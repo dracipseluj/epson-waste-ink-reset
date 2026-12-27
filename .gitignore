@@ -1,0 +1,31 @@
+# Only reviewed source, documentation and tests belong in this repository.
+# Never stage EEPROM data, private reports, USB logs, or downloaded packages.
+*
+!/.github/
+!/.github/workflows/
+!/.github/ISSUE_TEMPLATE/
+!/tests/
+!/tools/
+!/docs/
+!/.gitignore
+!/.gitattributes
+!/Epson-ET2800-E11.ps1
+!/entretien.py
+!/README.md
+!/README.fr.md
+!/THIRD_PARTY.md
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+!/docs/validation.md
+!/tests/launcher.ps1
+!/tests/test_guards.py
+!/tests/test_identity.py
+!/tests/test_roundtrip.py
+!/tests/test_transport.py
+!/tools/test.py
+!/tools/build.py
+!/.github/workflows/ci.yml
+!/.github/ISSUE_TEMPLATE/bug.md
+!/LICENSE
+!/docs/licensing-review.md
+!/tests/test_notices.py
